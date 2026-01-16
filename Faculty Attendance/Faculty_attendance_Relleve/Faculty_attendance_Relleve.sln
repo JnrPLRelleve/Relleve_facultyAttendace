@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Faculty_attendance_Relleve", "Faculty_attendance_Relleve\Faculty_attendance_Relleve.csproj", "{ED69CF67-F772-4AA4-A572-C0BB65247A1E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED69CF67-F772-4AA4-A572-C0BB65247A1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED69CF67-F772-4AA4-A572-C0BB65247A1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED69CF67-F772-4AA4-A572-C0BB65247A1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED69CF67-F772-4AA4-A572-C0BB65247A1E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4C2E0018-53FC-4FBB-A158-1F99E9272F91}
+	EndGlobalSection
+EndGlobal

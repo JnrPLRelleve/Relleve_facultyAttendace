@@ -1,0 +1,42 @@
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.exe
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.deps.json
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.runtimeconfig.json
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.dll
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.pdb
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.Form1.resources
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.loginForm.resources
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.Properties.Resources.resources
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.csproj.GenerateResource.cache
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.AssemblyInfoInputs.cache
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.AssemblyInfo.cs
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.csproj.CoreCompileInputs.cache
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.dll
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\refint\Faculty_attendance_Relleve.dll
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.pdb
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.genruntimeconfig.cache
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\ref\Faculty_attendance_Relleve.dll
+C:\Users\PUP-CITE-L1PC27\Documents\relleve_faculty\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.Form2.resources
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.Form1.resources
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.Form2.resources
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.loginForm.resources
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.Properties.Resources.resources
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.AssemblyInfoInputs.cache
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.AssemblyInfo.cs
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.sourcelink.json
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.dll
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\refint\Faculty_attendance_Relleve.dll
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.pdb
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.exe
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.deps.json
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.runtimeconfig.json
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.dll
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\bin\Debug\net8.0-windows\Faculty_attendance_Relleve.pdb
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.genruntimeconfig.cache
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\ref\Faculty_attendance_Relleve.dll
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.Form3_Reports.resources
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.Form4_AddStudent.resources
+C:\Users\Administrator\Downloads\Faculty Attendance\Faculty_attendance_Relleve\Faculty_attendance_Relleve\obj\Debug\net8.0-windows\Faculty_attendance_Relleve.Form5_settings.resources
